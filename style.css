@@ -1,0 +1,56 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 1% 10%;
+    gap: 50px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+}
+
+.header h4 {
+    margin: 0;
+}
+
+.links a {
+    margin: 10px;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.phrase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.call-to-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.footnote {
+    align-self: flex-end;
+}
+
+.footer {
+    text-align: center;
+}
