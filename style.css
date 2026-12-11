@@ -1,6 +1,7 @@
 body {
     display: flex;
     flex-direction: column;
+<<<<<<< HEAD
     font-family: 'Roboto', sans-serif, 'Times New Roman';
     margin: 0;
 }
@@ -8,11 +9,14 @@ body {
 .header, .presentation, .footer {
     background-color: #1F2937;
     color: #F9FAF8;
+=======
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 }
 
 .header {
     display: flex;
     justify-content: space-between;
+<<<<<<< HEAD
     align-items: top;
 }
 
@@ -23,6 +27,9 @@ body {
 
 .links a {
     margin: 10px;
+=======
+    align-items: center;
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 }
 
 .presentation {
@@ -30,6 +37,7 @@ body {
     align-items: center;
 }
 
+<<<<<<< HEAD
 .box {
     margin-bottom: 100px;
 }
@@ -58,12 +66,17 @@ body {
     color: #E5E7EB;
 } 
 
+=======
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 .information {
     display: flex;
     flex-direction: column;
     align-items: center;
+<<<<<<< HEAD
     background-color: white;
     font-size: 125%;
+=======
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 }
 
 .card-list {
@@ -71,6 +84,7 @@ body {
     justify-content: space-between;
 }
 
+<<<<<<< HEAD
 .card {
     padding: 0 0 100px 50px;
     text-align: center;
@@ -84,10 +98,13 @@ body {
     color: black;
 }
 
+=======
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 .phrase {
     display: flex;
     flex-direction: column;
     align-items: center;
+<<<<<<< HEAD
     background-color: #E5E7EB;
     font-size: 36px;
     Color: #1F2937;
@@ -102,12 +119,15 @@ body {
 .footnote {
     align-self: flex-end;
     padding-bottom: 100px;
+=======
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 }
 
 .call-to-action {
     display: flex;
     align-items: center;
     justify-content: space-around;
+<<<<<<< HEAD
     margin: 100px;
     background-color: #3882F6;
     color: white;
@@ -121,4 +141,10 @@ body {
 .header, .presentation, .information, .phrase, .footer {
     padding: 1% 10%;
     gap: 50px;
+=======
+}
+
+.footnote {
+    align-self: flex-end;
+>>>>>>> be5b8ba573b875bbcf360da3c1403dec2ccb325c
 }
