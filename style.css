@@ -78,8 +78,9 @@ body {
     text-align: center;
 }
 
-.card img {
-    background-color: blue;
+img {
+    border-radius: 25px;
+    background-color: azure;
 }
 
 .card .subtext{
